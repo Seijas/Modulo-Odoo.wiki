@@ -1,0 +1,1 @@
+Modificados nuevamente **views/openacademy.xml** y **models.py** para los dos segundos pasos **Search and Views** y **Grantt** del tutorial
