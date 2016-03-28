@@ -1,0 +1,1 @@
+Para finalizar la estructura básica del modulo, debemos crear cuatro ficheros: **controllers.py**, **demo.xml**, **models.py**, **templates.xml**, sus estructuras son básicas y se copian tal cual el tutorial que estamos siguiendo
