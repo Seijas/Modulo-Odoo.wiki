@@ -1,2 +1,3 @@
 Primero, dentro del servidor de Odoo, nos situamos en la carpeta **/opt/odoo/** y lanzamos el siguiente comando: **./odoo.py scaffold openacademy addons** y nos creará una plantilla del modulo.
+
 Desde el Ide de Netbeans (se puede usar cualquier otro, o incluso modificar los ficheros desde la consola con editores como el nano, o el vim) creamos un proyecto php remoto, y configuramos el ssh, para descargarnos la plantilla openacademy que creamos con anterioridad.
