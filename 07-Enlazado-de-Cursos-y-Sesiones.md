@@ -1,0 +1,2 @@
+Modificado el **models.py** añadiendo la linea que pide el tutorial
+Modificado nuevamente el fichero **views/openacademy.xml** sustituyendo el <page string="Abaout"> por la estructura dada en el tutorial
