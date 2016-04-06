@@ -1,0 +1,1 @@
+Añadido nuevo xml en **"views/workflows.xml"*** con la estructura dada en el tutorial de odo, y enlazado con **models.py**
